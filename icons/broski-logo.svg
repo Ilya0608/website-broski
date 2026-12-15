@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Броски · логотип: кубик в броске, одна точка улетает -->
+  <rect width="64" height="64" rx="16" fill="#F97141"/>
+  <g transform="rotate(-12 28 35)">
+    <rect x="13" y="20" width="30" height="30" rx="7.5" fill="#F5EEDF"/>
+    <circle cx="21.5" cy="41.5" r="3.4" fill="#14213A"/>
+    <circle cx="28" cy="35" r="3.4" fill="#14213A"/>
+  </g>
+  <!-- улетающая точка + штрихи движения -->
+  <circle cx="43.9" cy="10.8" r="3.5" fill="#14213A"/>
+  <g stroke="#F5EEDF" stroke-width="2.2" stroke-linecap="round">
+    <line x1="44.3" y1="17.6" x2="45.4" y2="15.9"/>
+    <line x1="37.9" y1="13.9" x2="38.8" y2="12.5"/>
+  </g>
+</svg>
